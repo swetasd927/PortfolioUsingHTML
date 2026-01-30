@@ -165,10 +165,13 @@
         </main>
     </header>
     <footer>
-        <p>
-            @2026 | Built by Sweta Dahal | All right reserved. 
+        <div>
+            <p id="footer"></p> 
             <a href="https://github.com/swetasd927" target="_blank">GitHub</a>
-        </p>
+        </div>
     </footer>
 </body>
+    <script>
+     document.getElementById("footer").innerHTML =  `© ${new Date().getFullYear()} | Built by Sweta Dahal | All right reserved.`
+</script>
 </html>
