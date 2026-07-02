@@ -91,7 +91,7 @@ class InteractiveAvatar {
             vx: Math.cos(angle) * speed,
             vy: Math.sin(angle) * speed - (isBurst ? 0.5 : 1), // Drift upwards
             size: Math.random() * 3 + 1,
-            color: Math.random() > 0.5 ? '#06b6d4' : '#8b5cf6',
+            color: Math.random() > 0.5 ? '#7c5cbf' : '#3dc9a0',
             alpha: 1,
             life: Math.random() * 30 + (isBurst ? 20 : 15)
         });
@@ -134,7 +134,7 @@ class InteractiveAvatar {
         this.ctx.stroke();
 
         // Animated dashed outer accent ring
-        this.ctx.strokeStyle = 'rgba(6, 182, 212, 0.05)';
+        this.ctx.strokeStyle = 'rgba(124, 92, 191, 0.08)';
         this.ctx.lineWidth = 1.5;
         this.ctx.setLineDash([8, 16]);
         this.ctx.beginPath();
@@ -174,7 +174,7 @@ class InteractiveAvatar {
             
             // Add subtle shadow glow when hovering
             if (this.mouse.isHovering) {
-                this.ctx.shadowColor = 'rgba(6, 182, 212, 0.15)';
+                this.ctx.shadowColor = 'rgba(124, 92, 191, 0.2)';
                 this.ctx.shadowBlur = 20;
             }
             
