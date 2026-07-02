@@ -3,191 +3,395 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Personal portfolio of a final year BSc CSIT student and full stack developer">
-    <title>Personal Portfolio Page</title>
-
+    <meta name="description" content="Personal portfolio of Sweta Dahal - Final Year BSc CSIT Student and Full Stack Developer Intern">
+    <title>Sweta Dahal | Portfolio</title>
+    
     <!-- Favicon -->
-  <link rel="icon" href="favicon.ico">
+    <link rel="icon" href="favicon.ico">
+    
+    <!-- CSS Style Sheets -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/components.css">
 </head>
 <body>
+    
+    <!-- Navigation Header -->
     <header>
-        <p>
-            <h4>Sweta Dahal</h4><br>
-            <strong>Final year B.Sc.CSIT Student</strong><br>
-            <em>Full stack developer intern</em>
-        </p>
-        <!--Navigation-->
-        <nav>
-            <ul>
-                <li><a href="/">Home</a></li>
-                <li><a href="/about">About</a></li>
-                <li><a href="/services">Services</a></li>
-                <li><a href="/contact">Contact</a></li>
-            </ul>
-        </nav>
-
-        <main>
-            <section id = "about">
-                <h2>About Me</h2>
-                <p>I am a <strong>final year BScCSIT student</strong> and <em> full stack intern</em>.
-                    I am passionate about learning technologies and building scalable, user-friendly web 
-                    applications and continously improving my skills. I like to explore and fix problems 
-                    into breakable parts and solve them. <br>Apart from this, I enjoy content creation 
-                    and video editing which strikes a creativity in me to create something that resonates
-                     with my audience. </p>
-                <p>
-                    My focus is on <span>clean code</span>, <u>consistency</u> and <small>continous learning</small>. 
-                </p>
-
-                <img src="images/profile.jpg" alt="Profile Image" width="150">
-            </section>
-
-            <section id = "skills">
-                <h2>Technical Skills</h2>
-                <ul>
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>TailwindCSS</li>
-                    <li>Javascript</li>
-                    <li>React</li>
-                    <li>Typescript</li>
-                    <li>NodeJS</li>
-                    <li>ExpressJS</li>
-                    <li>MongoDB</li>
-                </ul>
-                <h2>Tools</h2>
-                <ul>
-                    <li>Git & GitHub</li>
-                    <li>Vercel and Render</li>
-                    <li>VS Code</li>
-                </ul>
-                <table border="1">
-                    <caption>Skill Level Overview</caption>
-                    <thead>
-                        <tr>
-                            <th>Technology</th>
-                            <th>Level</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>HTML & CSS</td>
-                            <td>Advanced</td>
-                        </tr>
-                        <tr>
-                            <td>Tailwind CSS</td>
-                            <td>Intermediate</td>
-                        </tr>
-                        <tr>
-                            <td>Javascript & Typescript</td>
-                            <td>Intermediate</td>
-                        </tr>
-                        <tr>
-                            <td>React</td>
-                            <td>Intermediate</td>
-                        </tr>
-                        <tr>
-                            <td>NodeJS & Express JS</td>
-                            <td>Advanced</td>
-                        </tr>
-                        <tr>
-                            <td>MongoDB</td>
-                            <td>Intermediate</td>
-                        </tr>
-                        <tr>
-                            <td>EJS</td>
-                            <td>Intermediate</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </section>
-            <section id="projects">
-                <h2>Projects</h2>
-                <article>
-                    <h3>Full Stack Web Application</h3>
-                    <p>
-                        Built using <strong>React, NodeJS, Express, MongoDB and Tailwind CSS</strong>.
-                        Deployed using <em>Vercel</em> and explored <i>Render</i>
-                    </p>
-                </article>
-                <h3>Social Media Mini Applications</h3>
-                <p>
-                    Built using <b>EJS, NodeJS, MongoDB, ExpressJS, Javascript</b>.
-                </p>
-            </section>
-            <section>
-                <h3>Intro Audio</h3>
-                <audio controls>
-                    <source src="media/intro.mp3" type="audio/mp3">
-                    Your browser does not support audio.
-                </audio>
-            </section>
-            
-            <section>
-                <h2>Learning resources</h2>
-            
-            <div class="video-container">
-            <iframe
-                src="https://www.youtube-nocookie.com/embed/qz0aGYrrlhU"
-                allowfullscreen>
-            </iframe>
+        <div class="container">
+            <div class="logo">
+                <h4>Sweta Dahal</h4>
+                <span>BSc CSIT Student & Dev</span>
             </div>
-            </section>
-
-          <section>
-            <h2>My YouTube Content</h2>
-
-            <div class="video-box">
-                <iframe
-                src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
-                title="Sweta Dahal YouTube Video"
-                frameborder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowfullscreen>
-                </iframe>
-            </div>
-            </section>
-
-
-
-            <section id="contact">
-                <h2>Contact me</h2>
-                <form>
-                    <label>Full Name:</label><br>
-                    <input type="text"><br><br>
-
-                    <label>Email:</label><br>
-                    <input type="email"><br><br>
-
-                    <label>Date of Birth:</label><br>
-                    <input type="date"><br><br>
-
-                    <label>Experience Level:</label><br>
-                    <select>
-                        <option>Beginner</option>
-                        <option>Intermediate</option>
-                        <option>Advanced</option>
-                    </select><br><br>
-
-                    <label>Rate this portfolio:</label><br>
-                    <input type="range"><br><br>
-
-                    <label>Favourite Color:</label><br>
-                    <input type="color"><br><br>
-
-                    <label>Message</label><br>
-                    <textarea rows="10"></textarea><br><br>
-
-                    <button type="submit">Save Message</button>
-                </form>
-            </section>
-        </main>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle Navigation">☰</button>
+            <nav id="navMenu">
+                <ul>
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
+
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="grid-2">
+                    <div class="hero-content">
+                        <h1>Hi, I'm <span class="gradient-text">Sweta Dahal</span></h1>
+                        <p>A passionate final year B.Sc. CSIT student and full stack developer intern based in Nepal. I focus on building scalable web applications, writing clean code, and sharing my tech journey through content creation.</p>
+                        <div class="btn-group">
+                            <a href="#contact" class="btn btn-primary">Contact Me</a>
+                            <a href="#projects" class="btn btn-secondary">View Work</a>
+                        </div>
+                    </div>
+                    <div class="hero-avatar">
+                        <div class="avatar-container">
+                            <div class="avatar-glow"></div>
+                            <canvas id="avatarCanvas"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-content">
+                        <h2>About Me</h2>
+                        <p>I am currently a <strong>final year B.Sc. CSIT student</strong> working as a <em>full stack developer intern</em>. I love breaking down complex, challenging coding logic into small, manageable problems and solving them efficiently.</p>
+                        <p>In addition to software development, I enjoy creating engaging videos and editing content, bringing a touch of creativity to my technical background and connecting with the student developer community in Nepal.</p>
+                        <p>My development philosophy centers around writing <span class="highlight">clean code</span>, maintaining <span class="highlight">consistency</span>, and pursuing <span class="highlight">continuous learning</span> daily.</p>
+                    </div>
+                    <div class="about-img-wrapper">
+                        <img src="assets/images/profile.jpg" alt="Sweta Dahal Profile picture in between">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience">
+            <div class="container">
+                <h2 style="text-align: center;">Work & Education</h2>
+                <div class="experience-timeline">
+                    
+                    <div class="experience-item">
+                        <div class="experience-date">2026 - Present</div>
+                        <h3 class="experience-title">Full Stack Developer Intern</h3>
+                        <div class="experience-company">Technology Solutions / Internships</div>
+                        <ul class="experience-desc">
+                            <li>Developing responsive frontend layouts and backend APIs for scalable web applications.</li>
+                            <li>Working with React, Node.js, Express, MongoDB, and Tailwind CSS to build robust features.</li>
+                            <li>Integrating dynamic UI screens and optimizing site performances for seamless client delivery.</li>
+                        </ul>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="experience-date">2023 - Present</div>
+                        <h3 class="experience-title">B.Sc. Computer Science & IT Student</h3>
+                        <div class="experience-company">Tribhuvan University, Nepal</div>
+                        <ul class="experience-desc">
+                            <li>Acquiring deep knowledge in core computer science subjects, algorithms, data structures, and database systems.</li>
+                            <li>Applying academic methodologies directly to software solutions and full-stack projects.</li>
+                            <li>Participating in local developer groups, tech meetups, and open-source collaborative code sessions.</li>
+                        </ul>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="experience-date">2024 - Present</div>
+                        <h3 class="experience-title">Tech Content Creator</h3>
+                        <div class="experience-company">YouTube & Social Channels</div>
+                        <ul class="experience-desc">
+                            <li>Creating vlogs and educational videos documenting my developer internship and CSIT student routines.</li>
+                            <li>Providing guidance, review of college selections, and entrance exam preparation guides for incoming IT students.</li>
+                            <li>Gaining expertise in video scriptwriting, post-production video editing, and digital audience engagement.</li>
+                        </ul>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills">
+            <div class="container">
+                <h2>Technical Skills & Tools</h2>
+                <div class="skills-container">
+                    
+                    <!-- Skills Progress Bars -->
+                    <div class="skills-card">
+                        <h3>Core Competencies</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">NodeJS & Express JS</span>
+                                    <span class="skill-level">Advanced</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">HTML & CSS</span>
+                                    <span class="skill-level">Advanced</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">React</span>
+                                    <span class="skill-level">Intermediate</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 80%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Tailwind CSS</span>
+                                    <span class="skill-level">Intermediate</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 80%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Javascript & Typescript</span>
+                                    <span class="skill-level">Intermediate</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 75%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">MongoDB</span>
+                                    <span class="skill-level">Intermediate</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 70%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">EJS</span>
+                                    <span class="skill-level">Intermediate</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 65%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Tools Card -->
+                    <div class="tools-card">
+                        <h3>Development Tools</h3>
+                        <div class="tools-list">
+                            <span class="tool-tag">Git & GitHub</span>
+                            <span class="tool-tag">VS Code</span>
+                            <span class="tool-tag">Vercel</span>
+                            <span class="tool-tag">Render</span>
+                            <span class="tool-tag">Postman</span>
+                            <span class="tool-tag">Figma</span>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <div class="container">
+                <h2>Featured Projects</h2>
+                <div class="projects-grid">
+                    
+                    <div class="project-card">
+                        <h3>Full Stack Web Application</h3>
+                        <p>A responsive, high-performance web platform built with React, Node.js, Express, MongoDB, and Tailwind CSS. It supports user profiles, API integration, and is successfully deployed on Vercel and Render.</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>Express</span>
+                            <span>MongoDB</span>
+                            <span>Tailwind</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/swetasd927" target="_blank" class="project-link">GitHub ↗</a>
+                            <a href="#" class="project-link">Live Demo ↗</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <h3>Social Media Mini Applications</h3>
+                        <p>A micro blogging and social networking service built with EJS templates, Node.js, Express.js, and MongoDB. It handles authentication, data schemas, and clean server-side rendering logic.</p>
+                        <div class="project-tech">
+                            <span>Node.js</span>
+                            <span>Express</span>
+                            <span>MongoDB</span>
+                            <span>EJS</span>
+                            <span>Javascript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/swetasd927" target="_blank" class="project-link">GitHub ↗</a>
+                            <a href="#" class="project-link">Live Demo ↗</a>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Media Intro & Audio Section -->
+        <section id="media">
+            <div class="container">
+                <h2>Audio & Video Highlights</h2>
+                
+                <!-- Custom Audio Player Card -->
+                <div class="audio-card">
+                    <div class="audio-header">
+                        <div class="audio-icon-box">🎙️</div>
+                        <div class="audio-title-info">
+                            <h4>Intro Audio</h4>
+                            <p>Hear a quick audio summary of my background</p>
+                        </div>
+                    </div>
+                    <div class="audio-player-wrapper">
+                        <audio controls>
+                            <source src="assets/media/intro.mp3" type="audio/mp3">
+                            Your browser does not support the audio element.
+                        </audio>
+                    </div>
+                </div>
+
+                <!-- Video Highlights Grid -->
+                <div class="video-grid">
+                    <div class="video-box">
+                        <iframe
+                            src="https://www.youtube-nocookie.com/embed/qz0aGYrrlhU"
+                            title="Web Dev Resources"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                    <div class="video-box">
+                        <iframe
+                            src="https://www.youtube-nocookie.com/embed/qz0aGYrrlhU"
+                            title="Sweta Dahal Vlogs"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <div class="container">
+                <h2>Get In Touch</h2>
+                <div class="contact-container">
+                    <div class="contact-card">
+                        <form action="#" method="POST">
+                            <div class="form-group">
+                                <label for="fullName">Full Name</label>
+                                <input type="text" id="fullName" class="form-control" placeholder="Enter your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" class="form-control" placeholder="Enter your email address" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="dob">Date of Birth</label>
+                                <input type="date" id="dob" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="experienceLevel">Your Experience Level</label>
+                                <select id="experienceLevel" class="form-control">
+                                    <option value="beginner">Beginner Developer</option>
+                                    <option value="intermediate">Intermediate Developer</option>
+                                    <option value="advanced">Advanced Professional</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="rating">Rate this Portfolio</label>
+                                <input type="range" id="rating" min="1" max="10" value="8" class="form-control" style="width: 100%;">
+                            </div>
+                            <div class="form-group">
+                                <label for="favColor">Your Favorite Design Theme Color</label>
+                                <input type="color" id="favColor" value="#06b6d4" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" rows="5" class="form-control" placeholder="Type your message here..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%; border: none;">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
     <footer>
-        <p>
-            @2026 | Built by Sweta Dahal | All right reserved. 
-            <a href="https://github.com/swetasd927" target="_blank">GitHub</a>
-        </p>
+        <div class="container">
+            <p>
+                &copy; 2026 | Built by Sweta Dahal | All rights reserved.
+                <a href="https://github.com/swetasd927" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </p>
+        </div>
     </footer>
+
+    <!-- Interactive Canvas Avatar and Toggle script -->
+    <script src="assets/js/avatar.js" defer></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Mobile navigation toggle logic
+            const navToggle = document.getElementById('navToggle');
+            const navMenu = document.getElementById('navMenu');
+            if (navToggle && navMenu) {
+                navToggle.addEventListener('click', () => {
+                    navMenu.classList.toggle('open');
+                    navToggle.textContent = navMenu.classList.contains('open') ? '✕' : '☰';
+                });
+            }
+
+            // Scroll indicator active navigation highlight
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('nav a');
+            
+            window.addEventListener('scroll', () => {
+                let current = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    if (pageYOffset >= (sectionTop - 150)) {
+                        current = section.getAttribute('id');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href').slice(1) === current) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+        });
+    </script>
 </body>
 </html>
